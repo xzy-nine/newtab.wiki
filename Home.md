@@ -1,6 +1,8 @@
 # xzy新标签页扩展 - 项目wiki
 
 欢迎来到xzy新标签页扩展的中文wiki！这是一个功能丰富的Chrome内核的浏览器扩展，为用户提供个性化的新标签页体验。
+英语wiki: [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/xzy-nine/newtab)
+注意英语的版本是ai生成的而且是第三方的免费服务
 
 ## 📋 项目概述
 
